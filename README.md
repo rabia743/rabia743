@@ -5,9 +5,9 @@
 
 🤝 I'm looking for help with: Learning Machine Learning, understanding real-world ML workflows, and building portfolio-ready projects.
 
-🌱 I'm currently learning: Machine Learning, including Unsupervised Learning and K-Means Clustering.
+🌱 I'm currently learning: Machine Learning, including Deep Learning.
 
-💬 Ask me about: Python, Git & GitHub, Pandas, Matplotlib, Seaborn, Data & Text Cleaning, Basic Feature Engineering, Supervised Learning, and K-Means Clustering.
+💬 Ask me about: Python, Git & GitHub, Pandas, Matplotlib, Seaborn, Data & Text Cleaning, Basic Feature Engineering, Supervised Learning, and Unsupervised Learning.
 
 ⚡ Fun fact: I enjoy learning new technologies and turning my ideas into projects.
 
